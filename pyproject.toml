@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "husam-widthcheck"
+version = "0.3.0rc2"
+description = "Bounded record-width checks for UTF-8 comma-separated data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE", "NOTICE"]
+classifiers = ["Private :: Do Not Upload"]
+
+[project.scripts]
+widthcheck = "widthcheck:main"
+
+[tool.setuptools]
+py-modules = ["widthcheck"]
